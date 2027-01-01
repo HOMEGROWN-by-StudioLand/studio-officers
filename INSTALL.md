@@ -1,40 +1,45 @@
 # Installing the officers
 
-<!-- Carl, 8 Nov 2026, on the test page: "Use it". -->
+<!-- The same steps are on HOMEGROWN's guide page, "Check your website with the Website Officers": change both. -->
 
-## In Claude Code (the best way)
+You need a computer, the Claude app, and a paid Claude plan.
 
-Claude Code can open your site in Chrome and click through it like a visitor, so every officer can do its whole job.
+## Set it up once
 
-1. **Install Claude Code**: follow https://code.claude.com/docs/en/quickstart
-2. **Install Claude in Chrome**, the browser extension:
-   https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn
-3. **Make a folder for your site** (for example `my-studio-site`) and open Claude Code in it. If your site's code is on
-   your computer, open Claude Code in that folder instead.
-4. **Add the officers.** Type these two lines into Claude Code, one at a time:
+1. **Download the Claude app** and sign in: https://claude.com/download
+2. Press **Code** at the top of the sidebar.
+3. Above the box you type in, pick **Local**, then press the folder beside it and **Open folder**. Make a new folder for
+   your site (for example `my-studio-site`) and pick that. If your site's code is on your computer, pick its folder
+   instead.
+4. **Ask Claude to install them.** Copy this and send it:
 
    ```
-   /plugin marketplace add HOMEGROWN-by-StudioLand/studio-officers
-   /plugin install website@studioland
+   Install the Website Officers for me from https://github.com/HOMEGROWN-by-StudioLand/studio-officers and tell me if you need anything from me.
    ```
 
-5. **Turn on the browser** by typing `/chrome` and choosing **Enabled by default**.
-6. **Run one.** Type `/website:words` (or clutter, simplicity, delight, consistency, grandma, godzilla). The first time, it asks you a few
-   questions about your site. After that it goes straight to work.
+5. Say yes when it asks to install them. When it's done, start a new session in the same folder.
 
-When it's done, it opens a quiz in your browser. Answer it, press **Copy my answers**, and paste them back into Claude
-Code.
+## Run one
 
-Each officer remembers your answers in a hidden `.officers` folder inside your site's folder. Always open Claude Code in
-the same folder, so it remembers what you said last time.
+1. Tell Claude which one you want, and give it your website's address: "words pass on my site" (or "clutter pass",
+   "simplicity pass", "delight pass", "consistency pass", "grandma pass", "Godzilla my site").
+2. The first time, it asks you a few questions about your site. After that it goes straight to work.
+3. When it's done, it opens a quiz. Answer it, press **Copy my answers**, and paste them back to Claude.
 
-To get new versions: `/plugin marketplace update studioland`
+Each officer remembers your answers in a hidden `.officers` folder inside your site's folder. Always open the same folder,
+so it remembers what you said last time.
 
-## In the Claude app
+**Claude says it can't open your site?** In the app's **Settings**, open **Claude Code** (it may be called **Code**) and
+turn on **Let Claude use the built-in browser**. It asks before it opens your site the first time.
 
-The Claude app can read the words on your site, but it can't click through it or see it on a phone. The words and
-clutter officers work well there. Simplicity, delight, consistency, grandma and Godzilla only do part of their job, so use Claude Code for
-those if you can.
+**Want the newest versions?** Ask Claude to "update the Website Officers from
+https://github.com/HOMEGROWN-by-StudioLand/studio-officers".
+
+## In a normal Claude chat
+
+A normal chat can read the words on your site, but it can't click through it or see it on a phone. The words and clutter
+officers work well there. Simplicity, delight, consistency, grandma and Godzilla only do part of their job, so use **Code**
+in the app for those.
 
 1. In Claude, open **Settings**, then **Capabilities**, and turn on **Create and edit files** (it may be called
    "Code execution and file creation").
@@ -43,8 +48,20 @@ those if you can.
    [delight](downloads/delight.zip), [consistency](downloads/consistency.zip), [grandma](downloads/grandma.zip), [godzilla](downloads/godzilla.zip).
 3. Go to https://claude.ai/customize/skills, press **+**, choose **Create skill**, then **Upload a skill**. Upload one
    zip at a time.
-4. Start a new chat and say "words pass on my site" (or "clutter pass", "simplicity pass", "delight pass",
-   "consistency pass", "grandma pass", "Godzilla my site").
+4. Start a new chat and say "words pass on my site" (or any of the others above).
 
-The Claude app doesn't remember between chats. At the end of each round the officer gives you a file: keep it, and
-attach it the next time you run that officer.
+A normal chat doesn't remember the last one. At the end of each round the officer gives you a file: keep it, and attach it
+the next time you run that officer.
+
+## For Claude, when someone asks you to install these
+
+The person asking probably isn't a developer, so run this yourself and never ask them to open a terminal.
+
+1. Run `claude plugin marketplace add HOMEGROWN-by-StudioLand/studio-officers`, then
+   `claude plugin install website@studioland`. To update: `claude plugin marketplace update studioland`, then
+   `claude plugin update website@studioland`.
+2. If there is no `claude` command, download this repo somewhere temporary and copy every folder in
+   `plugins/website/skills/` into `.claude/skills/` in the folder they opened. If a folder with the same name is already
+   there and isn't one of these, ask before replacing it.
+3. Check that all seven are there: words, clutter, simplicity, delight, consistency, grandma, godzilla.
+4. Tell them it's done, and to start a new session in the same folder and say "words pass on my site".
