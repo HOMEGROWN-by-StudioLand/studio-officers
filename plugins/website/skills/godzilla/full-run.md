@@ -36,7 +36,7 @@ in the owner's own words, or one that says they decided it, is a decision, the s
 suggest undoing it without saying "you chose this on (date) because (their reason)" in the question. A note that only
 explains how something works, with nothing to show the owner chose it, isn't: ask on the quiz whether they did.
 
-In the Claude app there's no folder that lasts between chats. Ask the owner to attach their last round's file if they
+In a normal Claude chat there's no folder that lasts between chats. Ask the owner to attach their last round's file if they
 have one. At the end of the round, give them the new round file to keep.
 
 ## 3. Make the list of everything to look at, before looking at anything
@@ -59,9 +59,10 @@ section, a window that opens, a lightbox.
 
 ## 4. Open every line of the list
 
-Use a real browser. In Claude Code that's Claude in Chrome (start with `claude --chrome`, or type `/chrome`). If it
-isn't set up, walk the owner through installing it (https://code.claude.com/docs/en/chrome) rather than guessing from
-the code. For the phone size, make the window 390 by 844.
+Use a real browser. In the Claude app that's the built-in browser, or Claude in Chrome if they already have it. If you
+have neither, ask the owner to open the app's **Settings**, then **Claude Code** (or **Code**), and turn on **Let Claude use
+the built-in browser**, rather than guessing from the code. Never ask them to open a terminal. For the phone size, make
+the window 390 by 844.
 
 - **Do what a visitor would do on each page**, not just load it: press play, open the menu, scroll to the bottom,
   click through to booking.
@@ -128,7 +129,7 @@ The owner answers on a quiz page, not in a long message. Start from `quiz-templa
 - **Findings that are one change share one question**, so a long list stays quick. Nothing is dropped to make it
   shorter.
 - Save it as `officer-reports/<officer>-YYYY-MM-DD/index.html` with its pictures in an `img` folder beside it, and
-  open it in their browser. In the Claude app, show it as an artifact instead.
+  open it in their browser. In a normal Claude chat, show it as an artifact instead.
 - The page keeps their answers in their browser and has a **Copy my answers** button. Ask them to paste what it copies
   back into the chat.
 
